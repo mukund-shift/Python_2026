@@ -12,7 +12,6 @@ class Book:
     def __repr__(self):
         return f"{self.name} ({self.author}), {self.year} - genre: {self.genre}"
 
-
 # -----------------------------
 # Write your solution here
 # -----------------------------
